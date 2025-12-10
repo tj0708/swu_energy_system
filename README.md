@@ -1,0 +1,2 @@
+# swu_energy_system
+第一个项目，使用了cursor+deepseek+sealos完整实现了某大学电力能源系统的开发，前端使用了Vue+ElementPlus，后端使用了SpringBoot+Mybatis+PageHelper，数据库使用了mysql，云服务通过sealos实现。
